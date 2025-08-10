@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "any-lanterns-port:item/grow_lantern"
+  }
+}

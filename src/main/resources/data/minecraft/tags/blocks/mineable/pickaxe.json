@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "any-lanterns-port:copper_lantern",
+    "any-lanterns-port:gothic_lantern",
+    "any-lanterns-port:soul_gothic_lantern",
+    "any-lanterns-port:cat_lantern"
+  ]
+}

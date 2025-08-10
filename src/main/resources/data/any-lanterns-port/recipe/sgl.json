@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "minecraft:soul_lantern"
+  ],
+  "result": {
+    "count": 1,
+    "id": "any-lanterns-port:gothic_bluefire_lantern"
+  }
+}

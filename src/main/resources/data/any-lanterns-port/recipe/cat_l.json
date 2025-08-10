@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:music_disc_cat",
+    "minecraft:lantern"
+  ],
+  "result": {
+    "count": 1,
+    "id": "any-lanterns-port:cat_lantern"
+  }
+}
